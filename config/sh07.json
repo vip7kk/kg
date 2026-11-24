@@ -1,11 +1,20 @@
 {
     "data": {
-        "title": "welcome",
-        "id": "123",
+        "title": "https://app.betajay.com/Home?cid=efb760",
+        "id": "nhc81qkv0fls",
         "short": [
             "A",
             "B",
-            "C"
-        ]
+            "C",
+            "IN"
+        ],
+        "event": {
+        "DepositPerson": "durph4",
+        "DepositSubmit": "2eeqrn",
+        "login": "btvn6y",
+        "PageViewHome": "6bt8qd",
+        "purchase": "wiznb5",
+        "Register": "82zycl"
+    }
     }
 }
