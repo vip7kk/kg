@@ -2,6 +2,12 @@
     "data": {
         "title": "https://app.betajay.com/Home?cid=thm758",
         "id": "ryoz6bddid4w",
+          "short": [
+            "A",
+            "B",
+            "C",
+            "IN"
+        ],
         "event": {
         "DepositPerson": "1e2itx",
         "DepositSubmit": "ctwcvi",
