@@ -2,6 +2,14 @@
   "data": {
     "title": "https://www.baidu.com/",
     "id": "123",
-    "open": true
+    "open": true,
+    "event": {
+        "DepositPerson": "wbqcqr",
+        "DepositSubmit": "ogvcjh",
+        "login": "bq101x",
+        "PageViewHome": "el7ho4",
+        "purchase": "53dcry",
+        "Register": "o9x0rk"
+    }
   }
 }
