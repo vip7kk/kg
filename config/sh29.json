@@ -1,11 +1,7 @@
 {
   "data": {
-    "title": "welcome",
+    "title": "https://www.baidu.com/",
     "id": "123",
-    "short": [
-      "A",
-      "B",
-      "C"
-    ]
+    "open": true
   }
 }
