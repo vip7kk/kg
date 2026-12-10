@@ -1,14 +1,6 @@
 {
-    "data": {
-        "title": "https://app.betajay.com/Home?cid=tfr730",
-        "id": "hwc3zt08dyio",
-        "event": {
-        "DepositPerson": "i3aufq",
-        "DepositSubmit": "nu8f4k",
-        "Login": "40x86f",
-        "PageViewHome": "3aeqcl",
-        "purchase": "ap177y",
-        "Register": "cp5hul"
-    }
-    }
+  "data": {
+    "title": "welcome",
+    "id": "123"
+  }
 }
